@@ -3,7 +3,7 @@
   nushell,
   stdenvNoCC,
 }:
-if lib.versionOlder nushell.version "0.94" then
+if lib.versionOlder nushell.version "0.99" then
   throw "update-nixos-release is not available for Nushell ${nushell.version}"
 else
   stdenvNoCC.mkDerivation {
