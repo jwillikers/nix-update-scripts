@@ -3,7 +3,7 @@ use update-nixos-release.nu get_latest_nixos_release
 use update-nixos-release.nu update_nixos_release_in_flake
 use update-nixos-release.nu update_home_manager_release_in_flake
 
-use std assert
+use std/assert
 
 def test_get_latest_nixos_release [] {
     for t in [

@@ -1,8 +1,8 @@
 #!/usr/bin/env nu
 use update-nix-direnv.nu update_nix_direnv_in_envrc
 
-use std assert
-use std log
+use std/assert
+use std/log
 
 def test_update_nix_direnv_in_envrc [] {
     for t in [
